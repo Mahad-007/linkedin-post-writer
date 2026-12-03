@@ -1,0 +1,14 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "linkedin-post-writer",
+  "description": "LinkedIn posts that don't sound like AI.",
+  "owner": { "name": "Mahad", "url": "https://github.com/Mahad-007" },
+  "plugins": [
+    {
+      "name": "linkedin-post-writer",
+      "description": "Write LinkedIn posts that don't sound like AI, plus when to post.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

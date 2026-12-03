@@ -1,0 +1,10 @@
+{
+  "name": "linkedin-post-writer",
+  "version": "1.0.0",
+  "description": "Write LinkedIn posts that don't sound like AI: human voice rules, an AI-tell linter, and when to post.",
+  "author": { "name": "Mahad", "url": "https://github.com/Mahad-007" },
+  "homepage": "https://github.com/Mahad-007/linkedin-post-writer",
+  "repository": "https://github.com/Mahad-007/linkedin-post-writer",
+  "license": "MIT",
+  "keywords": ["linkedin", "writing", "copywriting", "social-media", "humanize"]
+}

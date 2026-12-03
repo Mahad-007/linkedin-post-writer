@@ -1,0 +1,12 @@
+name: Bug or install problem
+description: The skill didn't trigger, didn't install, or the checker is wrong
+labels: ["bug"]
+body:
+  - type: input
+    id: agent
+    attributes: { label: Agent and version, placeholder: "Claude Code 2.x, Codex, Cursor, Gemini CLI..." }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happened, and what you expected }
+    validations: { required: true }

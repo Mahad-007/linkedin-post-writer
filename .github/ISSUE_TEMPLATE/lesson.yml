@@ -1,0 +1,15 @@
+name: Share a lesson (a draft you rejected)
+description: A line or draft that sounded like AI, and the rule it should become
+labels: ["lesson"]
+body:
+  - type: textarea
+    id: bad
+    attributes: { label: The draft or line you rejected, description: Remove private details }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Why it was wrong }
+    validations: { required: true }
+  - type: textarea
+    id: rule
+    attributes: { label: The rule you'd add }

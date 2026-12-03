@@ -1,0 +1,11 @@
+name: Report an AI tell the checker misses
+description: A phrase or pattern that screams "AI wrote this"
+labels: ["ai-tell"]
+body:
+  - type: input
+    id: phrase
+    attributes: { label: Phrase or pattern }
+    validations: { required: true }
+  - type: textarea
+    id: example
+    attributes: { label: A real example (no private details) }
